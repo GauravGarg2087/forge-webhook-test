@@ -1,6 +1,6 @@
 def divide(a, b):
     return a / b
-
+#add comment
 
 def average(numbers):
     return sum(numbers) / len(numbers)
